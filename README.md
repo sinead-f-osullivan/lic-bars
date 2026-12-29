@@ -1,0 +1,1 @@
+Clipboard-fed license auditor for package.json files that writes a line-buffered minimal ASCII bar chart to stdout.
